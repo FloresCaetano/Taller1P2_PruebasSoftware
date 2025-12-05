@@ -232,6 +232,7 @@
       </svg>
       <h1>Hello, {{ title() }}</h1>
       <p>Congratulations! Your app is running. 🎉</p>
+      
     </div>
     <div class="divider" role="separator" aria-label="Divider"></div>
     <div class="right-side">
@@ -328,6 +329,19 @@
       </div>
     </div>
   </div>
+    <div style="margin-top: 2rem;">
+        <input 
+          id="email-input"
+          type="email" 
+          [(ngModel)]="email"
+          (input)="onEmailChange()"
+          placeholder="Ingresa el email"
+          style="padding: 0.5rem; border: 1px solid var(--gray-400); border-radius: 4px; width: 300px;"
+        />
+        <p style="margin-top: 0.5rem; font-size: 0.875rem;">
+          {{ emailMessage }}
+        </p>
+      </div>
 </main>
 
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
